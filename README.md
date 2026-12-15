@@ -5,19 +5,19 @@
 <!-- DAILY_RADAR_START -->
 ## 🛰️ Latest research / 最新研究 / Dernières recherches
 
-**Latest: 2026-12-14 (Europe/Paris)** · [中文深度报告](reports/2026/12/2026-12-14.md) · [All reports / 全部日报](reports/README.md)
+**Latest: 2026-12-15 (Europe/Paris)** · [中文深度报告](reports/2026/12/2026-12-15.md) · [All reports / 全部日报](reports/README.md)
 
 > **研究提醒：** 本栏目按报告观察日期排列，**不代表产品首次发布日期**。产品榜单、创始人主张和融资不等于留存或 PMF；请阅读报告中的原始证据与反面证据。
 
 | Date (Paris) | Featured research (observed products) | Full report |
 | --- | --- | --- |
+| 2026-12-15 | Research report (see evidence and limitations) | [Read](reports/2026/12/2026-12-15.md) |
 | 2026-12-14 | Research report (see evidence and limitations) | [Read](reports/2026/12/2026-12-14.md) |
 | 2026-12-12 | Research report (see evidence and limitations) | [Read](reports/2026/12/2026-12-12.md) |
 | 2026-12-11 | Research report (see evidence and limitations) | [Read](reports/2026/12/2026-12-11.md) |
 | 2026-12-08 | Research report (see evidence and limitations) | [Read](reports/2026/12/2026-12-08.md) |
 | 2026-12-07 | Research report (see evidence and limitations) | [Read](reports/2026/12/2026-12-07.md) |
 | 2026-12-05 | Research report (see evidence and limitations) | [Read](reports/2026/12/2026-12-05.md) |
-| 2026-12-03 | Research report (see evidence and limitations) | [Read](reports/2026/12/2026-12-03.md) |
 
 **Browse:** [Product profiles / 产品档案](products/) · [Insights / 需求洞察](insights/) · [Structured index / 产品索引](index/products.csv) · [Methodology / 研究方法](METHODOLOGY.md)
 
